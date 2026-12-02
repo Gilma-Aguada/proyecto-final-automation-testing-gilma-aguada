@@ -65,9 +65,17 @@ proyecto-final-automation-testing-gilma-aguada/
 
 ```
 ## ⚙️ Instalación de dependencias
+1- Clonar el repositorio:
 
-Para ejecutar el proyecto localmente, es necesario instalar las dependencias definidas en el archivo `requirements.txt`:
-`pip install -r requirements.txt`
+git clone https://github.com/Gilma-Aguada/proyecto-final-automation-testing-gilma-aguada.git
+
+2- Acceder al directorio del proyecto:
+
+cd proyecto-final-automation-testing-gilma-aguada
+
+3- Instalar las dependencias:
+
+pip install -r requirements.txt
 
 ## ▶️ ¿Cómo ejecutar las pruebas?
 
