@@ -62,3 +62,79 @@ proyecto-final-automation-testing-gilma-aguada/
 ├── pytest.ini                   # Configuración de Pytest (rutas, marcadores, opciones)
 ├── README.md                    # Documentación general del proyecto
 └── requirements.txt             # Dependencias exactas del entorno Python
+
+---
+
+## ⚙️ Instalación de dependencias
+
+Para ejecutar el proyecto localmente es necesario instalar las dependencias definidas en el archivo `requirements.txt`.
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+## ▶️ ¿Cómo ejecutar las pruebas?
+
+Para ejecutar toda la suite de pruebas:
+
+```bash
+pytest
+```
+
+Para ejecutar únicamente las pruebas UI:
+
+```bash
+pytest tests/test_login_csv.py
+pytest tests/test_carrito_json.py
+```
+
+Para ejecutar únicamente las pruebas API:
+
+```bash
+pytest tests/test_login_api.py
+pytest tests/test_users_api.py
+```
+
+Para generar el reporte HTML:
+
+```bash
+pytest --html=reports/reporte.html --self-contained-html
+```
+
+---
+
+## 📊 ¿Cómo interpretar los reportes generados?
+
+Al finalizar la ejecución, Pytest genera un reporte HTML con el resultado de las pruebas ejecutadas.
+
+El reporte permite visualizar:
+
+- Cantidad de pruebas ejecutadas.
+- Pruebas aprobadas.
+- Pruebas fallidas.
+- Tiempo de ejecución.
+- Detalle de errores encontrados.
+
+Las capturas de pantalla generadas ante fallos se almacenan en:
+
+```text
+reports/screens/
+```
+
+El registro detallado de ejecución puede consultarse en:
+
+```text
+logs/suite.log
+```
+
+El reporte HTML generado se encuentra en:
+
+```text
+reports/reporte.html
+```
+
+---
+
+
