@@ -188,3 +188,53 @@ tests\test_carrito_json.py:18: AssertionError
 2026-12-02 12:41:16 | INFO     | test_users_api | Consultando recurso creado con GET en https://reqres.in/api/users/222
 2026-12-02 12:41:17 | INFO     | test_users_api | Respuesta GET encadenado recibida con status 404
 2026-12-02 12:41:17 | INFO     | conftest | Test PASSED: tests/test_users_api.py::test_crear_y_consultar_usuario_encadenado (1.04s)
+2026-12-02 15:41:34 | INFO     | conftest | Iniciando navegador Chrome
+2026-12-02 15:41:38 | INFO     | test_carrito_json | Iniciando prueba de carrito con producto='Sauce Labs Backpack'
+2026-12-02 15:41:41 | INFO     | test_carrito_json | Sesión iniciada; consultando productos disponibles en el catálogo
+2026-12-02 15:41:41 | INFO     | test_carrito_json | Producto 'Sauce Labs Backpack' encontrado; agregando al carrito
+2026-12-02 15:41:42 | INFO     | test_carrito_json | Producto 'Sauce Labs Backpack' verificado en el carrito correctamente
+2026-12-02 15:41:42 | INFO     | conftest | Test PASSED: tests/test_carrito_json.py::test_agregar_producto_desde_json_al_carrito[producto0] (4.22s)
+2026-12-02 15:41:42 | INFO     | conftest | Cerrando navegador Chrome
+2026-12-02 15:41:45 | INFO     | conftest | Iniciando navegador Chrome
+2026-12-02 15:41:47 | INFO     | test_carrito_json | Iniciando prueba de carrito con producto='Sauce Labs Bike Light'
+2026-12-02 15:41:51 | INFO     | test_carrito_json | Sesión iniciada; consultando productos disponibles en el catálogo
+2026-12-02 15:41:51 | INFO     | test_carrito_json | Producto 'Sauce Labs Bike Light' encontrado; agregando al carrito
+2026-12-02 15:41:51 | INFO     | test_carrito_json | Producto 'Sauce Labs Bike Light' verificado en el carrito correctamente
+2026-12-02 15:41:51 | INFO     | conftest | Test PASSED: tests/test_carrito_json.py::test_agregar_producto_desde_json_al_carrito[producto1] (4.30s)
+2026-12-02 15:41:51 | INFO     | conftest | Cerrando navegador Chrome
+2026-12-02 15:41:54 | INFO     | test_login_api | Enviando POST a https://reqres.in/api/login para email='eve.holt@reqres.in' (esperado=200)
+2026-12-02 15:41:54 | INFO     | test_login_api | Respuesta recibida con status 200
+2026-12-02 15:41:54 | INFO     | test_login_api | Token de login validado correctamente
+2026-12-02 15:41:54 | INFO     | conftest | Test PASSED: tests/test_login_api.py::test_login_api_parametrizado[payload0-200-True] (0.63s)
+2026-12-02 15:41:54 | INFO     | test_login_api | Enviando POST a https://reqres.in/api/login para email='eve.holt@reqres.in' (esperado=400)
+2026-12-02 15:42:18 | INFO     | test_login_api | Respuesta recibida con status 400
+2026-12-02 15:42:18 | INFO     | test_login_api | Error de login validado: Missing password
+2026-12-02 15:42:18 | INFO     | conftest | Test PASSED: tests/test_login_api.py::test_login_api_parametrizado[payload1-400-False] (23.36s)
+2026-12-02 15:42:18 | INFO     | conftest | Iniciando navegador Chrome
+2026-12-02 15:42:20 | INFO     | test_login_csv | Ejecutando login con usuario='standard_user' (valido=True)
+2026-12-02 15:42:23 | INFO     | test_login_csv | Login exitoso verificado para 'standard_user'
+2026-12-02 15:42:23 | INFO     | conftest | Test PASSED: tests/test_login_csv.py::test_login_con_csv[datos_usuario0] (3.00s)
+2026-12-02 15:42:23 | INFO     | conftest | Cerrando navegador Chrome
+2026-12-02 15:42:26 | INFO     | conftest | Iniciando navegador Chrome
+2026-12-02 15:42:28 | INFO     | test_login_csv | Ejecutando login con usuario='locked_out_user' (valido=False)
+2026-12-02 15:42:31 | INFO     | test_login_csv | Error de login verificado para 'locked_out_user': Epic sadface: Sorry, this user has been locked out.
+2026-12-02 15:42:31 | INFO     | conftest | Test PASSED: tests/test_login_csv.py::test_login_con_csv[datos_usuario1] (3.06s)
+2026-12-02 15:42:31 | INFO     | conftest | Cerrando navegador Chrome
+2026-12-02 15:42:33 | INFO     | conftest | Iniciando navegador Chrome
+2026-12-02 15:42:36 | INFO     | test_login_csv | Ejecutando login con usuario='problem_user' (valido=True)
+2026-12-02 15:42:39 | INFO     | test_login_csv | Login exitoso verificado para 'problem_user'
+2026-12-02 15:42:39 | INFO     | conftest | Test PASSED: tests/test_login_csv.py::test_login_con_csv[datos_usuario2] (3.31s)
+2026-12-02 15:42:39 | INFO     | conftest | Cerrando navegador Chrome
+2026-12-02 15:42:42 | INFO     | test_users_api | Consultando lista de usuarios en https://reqres.in/api/users (page=1)
+2026-12-02 15:43:10 | INFO     | test_users_api | Respuesta GET recibida con status 200
+2026-12-02 15:43:10 | INFO     | test_users_api | Validados 6 usuarios correctamente
+2026-12-02 15:43:10 | INFO     | conftest | Test PASSED: tests/test_users_api.py::test_obtener_usuarios_api (28.69s)
+2026-12-02 15:43:10 | INFO     | test_users_api | Enviando DELETE a https://reqres.in/api/users/2
+2026-12-02 15:43:11 | INFO     | test_users_api | Respuesta DELETE recibida con status 204
+2026-12-02 15:43:11 | INFO     | test_users_api | Eliminación de usuario validada correctamente
+2026-12-02 15:43:11 | INFO     | conftest | Test PASSED: tests/test_users_api.py::test_eliminar_usuario_api (0.31s)
+2026-12-02 15:43:11 | INFO     | test_users_api | Creando usuario con POST en https://reqres.in/api/users: {'name': 'Gilma', 'job': 'QA Automation'}
+2026-12-02 15:43:11 | INFO     | test_users_api | Respuesta POST recibida con status 201
+2026-12-02 15:43:11 | INFO     | test_users_api | Consultando recurso creado con GET en https://reqres.in/api/users/63
+2026-12-02 15:43:22 | INFO     | test_users_api | Respuesta GET encadenado recibida con status 404
+2026-12-02 15:43:22 | INFO     | conftest | Test PASSED: tests/test_users_api.py::test_crear_y_consultar_usuario_encadenado (11.20s)
