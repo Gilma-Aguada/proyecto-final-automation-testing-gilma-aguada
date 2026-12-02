@@ -63,14 +63,11 @@ proyecto-final-automation-testing-gilma-aguada/
 ├── README.md                    # Documentación general del proyecto
 └── requirements.txt             # Dependencias exactas del entorno Python
 
-
+```
 ## Instalación de dependencias
 
 Para ejecutar el proyecto localmente, es necesario instalar las dependencias definidas en el archivo `requirements.txt`:
-
-```bash
-pip install -r requirements.txt
-```
+`pip install -r requirements.txt`
 
 ## ▶️ ¿Cómo ejecutar las pruebas?
 
