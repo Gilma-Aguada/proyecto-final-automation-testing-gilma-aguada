@@ -1,0 +1,140 @@
+2026-11-30 19:28:38 | INFO     | conftest | Iniciando navegador Chrome...
+2026-11-30 19:28:52 | INFO     | test_carrito_json | Verificando producto desde JSON: 'Sauce Labs Backpack'
+2026-11-30 19:28:58 | ERROR    | conftest | Fallo en 'test_agregar_producto_desde_json_al_carrito[producto0]'. Captura: reports\screens\20261130_192857_test_agregar_producto_desde_json_al_carrito[producto0].png
+2026-11-30 19:28:58 | INFO     | conftest | Cerrando navegador Chrome...
+2026-11-30 19:29:00 | INFO     | conftest | Iniciando navegador Chrome...
+2026-11-30 19:29:02 | INFO     | test_carrito_json | Verificando producto desde JSON: 'Sauce Labs Bike Light'
+2026-11-30 19:29:06 | ERROR    | conftest | Fallo en 'test_agregar_producto_desde_json_al_carrito[producto1]'. Captura: reports\screens\20261130_192906_test_agregar_producto_desde_json_al_carrito[producto1].png
+2026-11-30 19:29:06 | INFO     | conftest | Cerrando navegador Chrome...
+2026-11-30 19:29:08 | INFO     | conftest | Iniciando navegador Chrome...
+2026-11-30 19:29:11 | INFO     | test_login_csv | Ejecutando login con usuario='standard_user' (valido=True)
+2026-11-30 19:29:14 | INFO     | test_login_csv | Login exitoso verificado para 'standard_user'
+2026-11-30 19:29:14 | INFO     | conftest | Cerrando navegador Chrome...
+2026-11-30 19:29:17 | INFO     | conftest | Iniciando navegador Chrome...
+2026-11-30 19:29:19 | INFO     | test_login_csv | Ejecutando login con usuario='locked_out_user' (valido=False)
+2026-11-30 19:29:22 | INFO     | test_login_csv | Error de login verificado para 'locked_out_user': Epic sadface: Sorry, this user has been locked out.
+2026-11-30 19:29:22 | INFO     | conftest | Cerrando navegador Chrome...
+2026-11-30 19:29:25 | INFO     | conftest | Iniciando navegador Chrome...
+2026-11-30 19:29:27 | INFO     | test_login_csv | Ejecutando login con usuario='problem_user' (valido=True)
+2026-11-30 19:29:30 | INFO     | test_login_csv | Login exitoso verificado para 'problem_user'
+2026-11-30 19:29:30 | INFO     | conftest | Cerrando navegador Chrome...
+2026-11-30 19:46:30 | INFO     | conftest | Iniciando navegador Chrome...
+2026-11-30 19:46:32 | INFO     | test_carrito_json | Verificando producto desde JSON: 'Sauce Labs Backpack'
+2026-11-30 19:46:37 | ERROR    | conftest | Fallo en 'test_agregar_producto_desde_json_al_carrito[producto0]'. Captura: reports\screens\20261130_194637_test_agregar_producto_desde_json_al_carrito[producto0].png
+2026-11-30 19:46:37 | INFO     | conftest | Cerrando navegador Chrome...
+2026-11-30 19:46:40 | INFO     | conftest | Iniciando navegador Chrome...
+2026-11-30 19:46:42 | INFO     | test_carrito_json | Verificando producto desde JSON: 'Sauce Labs Bike Light'
+2026-11-30 19:46:46 | ERROR    | conftest | Fallo en 'test_agregar_producto_desde_json_al_carrito[producto1]'. Captura: reports\screens\20261130_194646_test_agregar_producto_desde_json_al_carrito[producto1].png
+2026-11-30 19:46:46 | INFO     | conftest | Cerrando navegador Chrome...
+2026-11-30 19:46:49 | INFO     | conftest | Iniciando navegador Chrome...
+2026-11-30 19:46:51 | INFO     | test_login_csv | Ejecutando login con usuario='standard_user' (valido=True)
+2026-11-30 19:46:54 | INFO     | test_login_csv | Login exitoso verificado para 'standard_user'
+2026-11-30 19:46:54 | INFO     | conftest | Cerrando navegador Chrome...
+2026-11-30 19:46:57 | INFO     | conftest | Iniciando navegador Chrome...
+2026-11-30 19:46:59 | INFO     | test_login_csv | Ejecutando login con usuario='locked_out_user' (valido=False)
+2026-11-30 19:47:02 | INFO     | test_login_csv | Error de login verificado para 'locked_out_user': Epic sadface: Sorry, this user has been locked out.
+2026-11-30 19:47:02 | INFO     | conftest | Cerrando navegador Chrome...
+2026-11-30 19:47:04 | INFO     | conftest | Iniciando navegador Chrome...
+2026-11-30 19:47:07 | INFO     | test_login_csv | Ejecutando login con usuario='problem_user' (valido=True)
+2026-11-30 19:47:10 | INFO     | test_login_csv | Login exitoso verificado para 'problem_user'
+2026-11-30 19:47:10 | INFO     | conftest | Cerrando navegador Chrome...
+2026-11-30 19:49:08 | INFO     | conftest | Iniciando navegador Chrome...
+2026-11-30 19:49:10 | INFO     | test_carrito_json | Verificando producto desde JSON: 'Sauce Labs Backpack'
+2026-11-30 19:49:14 | INFO     | test_carrito_json | Producto 'Sauce Labs Backpack' verificado en catálogo y carrito.
+2026-11-30 19:49:14 | INFO     | conftest | Cerrando navegador Chrome...
+2026-11-30 19:49:16 | INFO     | conftest | Iniciando navegador Chrome...
+2026-11-30 19:49:18 | INFO     | test_carrito_json | Verificando producto desde JSON: 'Sauce Labs Bike Light'
+2026-11-30 19:49:22 | INFO     | test_carrito_json | Producto 'Sauce Labs Bike Light' verificado en catálogo y carrito.
+2026-11-30 19:49:22 | INFO     | conftest | Cerrando navegador Chrome...
+2026-11-30 19:49:24 | INFO     | conftest | Iniciando navegador Chrome...
+2026-11-30 19:49:27 | INFO     | test_login_csv | Ejecutando login con usuario='standard_user' (valido=True)
+2026-11-30 19:49:30 | INFO     | test_login_csv | Login exitoso verificado para 'standard_user'
+2026-11-30 19:49:30 | INFO     | conftest | Cerrando navegador Chrome...
+2026-11-30 19:49:32 | INFO     | conftest | Iniciando navegador Chrome...
+2026-11-30 19:49:35 | INFO     | test_login_csv | Ejecutando login con usuario='locked_out_user' (valido=False)
+2026-11-30 19:49:38 | INFO     | test_login_csv | Error de login verificado para 'locked_out_user': Epic sadface: Sorry, this user has been locked out.
+2026-11-30 19:49:38 | INFO     | conftest | Cerrando navegador Chrome...
+2026-11-30 19:49:40 | INFO     | conftest | Iniciando navegador Chrome...
+2026-11-30 19:49:43 | INFO     | test_login_csv | Ejecutando login con usuario='problem_user' (valido=True)
+2026-11-30 19:49:45 | INFO     | test_login_csv | Login exitoso verificado para 'problem_user'
+2026-11-30 19:49:45 | INFO     | conftest | Cerrando navegador Chrome...
+2026-12-01 19:39:48 | INFO     | conftest | Iniciando navegador Chrome...
+2026-12-01 19:39:56 | INFO     | test_carrito_json | Verificando producto desde JSON: 'Sauce Labs Backpack'
+2026-12-01 19:40:00 | INFO     | test_carrito_json | Producto 'Sauce Labs Backpack' verificado en catálogo y carrito.
+2026-12-01 19:40:00 | INFO     | conftest | Cerrando navegador Chrome...
+2026-12-01 19:40:03 | INFO     | conftest | Iniciando navegador Chrome...
+2026-12-01 19:40:05 | INFO     | test_carrito_json | Verificando producto desde JSON: 'Sauce Labs Bike Light'
+2026-12-01 19:40:08 | INFO     | test_carrito_json | Producto 'Sauce Labs Bike Light' verificado en catálogo y carrito.
+2026-12-01 19:40:08 | INFO     | conftest | Cerrando navegador Chrome...
+2026-12-01 19:40:11 | INFO     | conftest | Iniciando navegador Chrome...
+2026-12-01 19:40:13 | INFO     | test_login_csv | Ejecutando login con usuario='standard_user' (valido=True)
+2026-12-01 19:40:16 | INFO     | test_login_csv | Login exitoso verificado para 'standard_user'
+2026-12-01 19:40:16 | INFO     | conftest | Cerrando navegador Chrome...
+2026-12-01 19:40:19 | INFO     | conftest | Iniciando navegador Chrome...
+2026-12-01 19:40:21 | INFO     | test_login_csv | Ejecutando login con usuario='locked_out_user' (valido=False)
+2026-12-01 19:40:24 | INFO     | test_login_csv | Error de login verificado para 'locked_out_user': Epic sadface: Sorry, this user has been locked out.
+2026-12-01 19:40:24 | INFO     | conftest | Cerrando navegador Chrome...
+2026-12-01 19:40:26 | INFO     | conftest | Iniciando navegador Chrome...
+2026-12-01 19:40:28 | INFO     | test_login_csv | Ejecutando login con usuario='problem_user' (valido=True)
+2026-12-01 19:40:31 | INFO     | test_login_csv | Login exitoso verificado para 'problem_user'
+2026-12-01 19:40:31 | INFO     | conftest | Cerrando navegador Chrome...
+2026-12-01 21:04:22 | INFO     | conftest | Test PASSED: tests/test_login_api.py::test_login_api_parametrizado[payload0-200-True] (11.62s)
+2026-12-01 21:04:26 | INFO     | conftest | Test PASSED: tests/test_login_api.py::test_login_api_parametrizado[payload1-400-False] (3.57s)
+2026-12-01 21:04:26 | INFO     | conftest | Test PASSED: tests/test_users_api.py::test_obtener_usuarios_api (0.50s)
+2026-12-01 21:04:27 | INFO     | conftest | Test PASSED: tests/test_users_api.py::test_eliminar_usuario_api (1.29s)
+2026-12-01 21:04:56 | INFO     | conftest | Test PASSED: tests/test_users_api.py::test_crear_y_consultar_usuario_encadenado (28.88s)
+2026-12-01 21:11:55 | INFO     | test_users_api | Consultando lista de usuarios en https://reqres.in/api/users (page=1)
+2026-12-01 21:11:56 | INFO     | test_users_api | Respuesta GET recibida con status 200
+2026-12-01 21:11:56 | INFO     | test_users_api | Validados 6 usuarios correctamente
+2026-12-01 21:11:56 | INFO     | conftest | Test PASSED: tests/test_users_api.py::test_obtener_usuarios_api (0.56s)
+2026-12-01 21:11:56 | INFO     | test_users_api | Enviando DELETE a https://reqres.in/api/users/2
+2026-12-01 21:12:04 | INFO     | test_users_api | Respuesta DELETE recibida con status 204
+2026-12-01 21:12:04 | INFO     | test_users_api | Eliminación de usuario validada correctamente
+2026-12-01 21:12:04 | INFO     | conftest | Test PASSED: tests/test_users_api.py::test_eliminar_usuario_api (7.53s)
+2026-12-01 21:12:04 | INFO     | test_users_api | Creando usuario con POST en https://reqres.in/api/users: {'name': 'Gilma', 'job': 'QA Automation'}
+2026-12-01 21:12:25 | INFO     | test_users_api | Respuesta POST recibida con status 201
+2026-12-01 21:12:25 | INFO     | test_users_api | Consultando recurso creado con GET en https://reqres.in/api/users/141
+2026-12-01 21:12:26 | INFO     | test_users_api | Respuesta GET encadenado recibida con status 404
+2026-12-01 21:12:26 | INFO     | conftest | Test PASSED: tests/test_users_api.py::test_crear_y_consultar_usuario_encadenado (22.05s)
+2026-12-01 21:30:27 | INFO     | conftest | Iniciando navegador Chrome
+2026-12-01 21:30:29 | INFO     | test_carrito_json | Iniciando prueba de carrito con producto='Sauce Labs Backpack'
+2026-12-01 21:30:33 | INFO     | test_carrito_json | Sesión iniciada; consultando productos disponibles en el catálogo
+2026-12-01 21:30:33 | INFO     | test_carrito_json | Producto 'Sauce Labs Backpack' encontrado; agregando al carrito
+2026-12-01 21:30:34 | INFO     | test_carrito_json | Producto 'Sauce Labs Backpack' verificado en el carrito correctamente
+2026-12-01 21:30:34 | INFO     | conftest | Test PASSED: tests/test_carrito_json.py::test_agregar_producto_desde_json_al_carrito[producto0] (4.85s)
+2026-12-01 21:30:34 | INFO     | conftest | Cerrando navegador Chrome
+2026-12-01 21:30:37 | INFO     | conftest | Iniciando navegador Chrome
+2026-12-01 21:30:39 | INFO     | test_carrito_json | Iniciando prueba de carrito con producto='Sauce Labs Bike Light'
+2026-12-01 21:30:42 | INFO     | test_carrito_json | Sesión iniciada; consultando productos disponibles en el catálogo
+2026-12-01 21:30:42 | INFO     | test_carrito_json | Producto 'Sauce Labs Bike Light' encontrado; agregando al carrito
+2026-12-01 21:30:43 | INFO     | test_carrito_json | Producto 'Sauce Labs Bike Light' verificado en el carrito correctamente
+2026-12-01 21:30:43 | INFO     | conftest | Test PASSED: tests/test_carrito_json.py::test_agregar_producto_desde_json_al_carrito[producto1] (3.76s)
+2026-12-01 21:30:43 | INFO     | conftest | Cerrando navegador Chrome
+2026-12-01 21:39:13 | INFO     | conftest | Iniciando navegador Chrome
+2026-12-01 21:39:15 | INFO     | test_carrito_json | Iniciando prueba de carrito con producto='Sauce Labs Backpack'
+2026-12-01 21:39:20 | ERROR    | conftest | Test FAILED: tests/test_carrito_json.py::test_agregar_producto_desde_json_al_carrito[producto0] (4.06s)
+2026-12-01 21:39:20 | ERROR    | conftest | Detalle del fallo en tests/test_carrito_json.py::test_agregar_producto_desde_json_al_carrito[producto0]: driver = <selenium.webdriver.chrome.webdriver.WebDriver (session="8fa9fc9e6ef4ad0283a7619e54ef42b7")>
+producto = {'nombre_producto': 'Sauce Labs Backpack', 'precio': '.99'}
+
+    @pytest.mark.ui
+    @pytest.mark.parametrize("producto", productos_data)
+    def test_agregar_producto_desde_json_al_carrito(driver, producto):
+        """Verifica el producto de productos.json en el catálogo y lo agrega al carrito."""
+        nombre_producto = producto["nombre_producto"]
+        logger.info(f"Iniciando prueba de carrito con producto='{nombre_producto}'")
+    
+        inventario = LoginPage(driver).abrir().hacer_login("standard_user", "secret_sauce")
+>       assert False, "Fallo de prueba para captura"
+E       AssertionError: Fallo de prueba para captura
+E       assert False
+
+tests\test_carrito_json.py:18: AssertionError
+2026-12-01 21:39:20 | INFO     | conftest | Captura guardada en: reports\screens\20261201_213920_test_agregar_producto_desde_json_al_carrito[producto0].png
+2026-12-01 21:39:20 | INFO     | conftest | Cerrando navegador Chrome
+2026-12-01 21:42:04 | INFO     | conftest | Iniciando navegador Chrome
+2026-12-01 21:42:06 | INFO     | test_carrito_json | Iniciando prueba de carrito con producto='Sauce Labs Backpack'
+2026-12-01 21:42:11 | INFO     | test_carrito_json | Sesión iniciada; consultando productos disponibles en el catálogo
+2026-12-01 21:42:11 | INFO     | test_carrito_json | Producto 'Sauce Labs Backpack' encontrado; agregando al carrito
+2026-12-01 21:42:11 | INFO     | test_carrito_json | Producto 'Sauce Labs Backpack' verificado en el carrito correctamente
+2026-12-01 21:42:11 | INFO     | conftest | Test PASSED: tests/test_carrito_json.py::test_agregar_producto_desde_json_al_carrito[producto0] (5.67s)
+2026-12-01 21:42:11 | INFO     | conftest | Cerrando navegador Chrome
